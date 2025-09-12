@@ -18,7 +18,7 @@ Applies to: **Any system with AMD Ryzen AI Max+ 395 (Strix Halo)**
 
 ## 📦 Required Files
 
-- **ROMs**: `vbios_8060s.bin`, `AMDGopDriver.rom` — upload to `/usr/share/kvm/`
+- **ROMs**: [vbios_8060s.bin](https://github.com/Uhh-IDontKnow/Proxmox_AMD_AI_Max_395_Radeon_8060s_GPU_Passthrough/blob/main/vbios_8060s.bin), [AMDGopDriver.rom](https://github.com/Uhh-IDontKnow/Proxmox_AMD_AI_Max_395_Radeon_8060s_GPU_Passthrough/blob/main/AMDGopDriver.rom) — upload to `/usr/share/kvm/` with scp
 - **VirtIO ISO**: [virtio-win-0.1.271.iso](https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/)
 - **Windows Drivers**:  
   👉 [AMD Ryzen AI Max+ 395 Official Driver Package](https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-ai-max-series/amd-ryzen-ai-max-plus-395.html)
@@ -212,3 +212,8 @@ Make it executable:
 ```bash
 chmod +x setup-passthrough.sh
 ```
+
+---
+
+### 🤝 Contributions
+Pull requests welcome! If you’ve validated this on other Strix Halo systems or discovered quirks, feel free to fork and improve.
