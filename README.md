@@ -215,5 +215,11 @@ chmod +x setup-passthrough.sh
 
 ---
 
+### 📘 License
+
+This project is licensed under the MIT License, See the `LICENSE` file for details
+
+---
+
 ### 🤝 Contributions
 Pull requests welcome! If you’ve validated this on other Strix Halo systems or discovered quirks, feel free to fork and improve.
