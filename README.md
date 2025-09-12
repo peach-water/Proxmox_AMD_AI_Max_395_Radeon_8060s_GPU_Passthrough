@@ -1,5 +1,3 @@
-# Proxmox 9 GPU Passthrough Guide for AMD Ryzen AI Max+ 395 (Strix Halo / 8060S)
-
 # 🧠 Strix Halo GPU Passthrough on Proxmox 9 (AI Max+ 395)
 
 ![Proxmox Version](https://img.shields.io/badge/Proxmox-9.x-blue)
