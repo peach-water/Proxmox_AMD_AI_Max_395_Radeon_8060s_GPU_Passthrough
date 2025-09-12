@@ -181,6 +181,8 @@ Test playback to confirm functionality.
 - If you reboot the VM, passthrough will usually break until you reboot the Proxmox host.  
 - This guide was tested on GMKtec Evo-X2 with Strix Halo 8060S GPU, but should apply to other Ryzen AI Max+ 395 systems.
 
+---
+
 ### Optional “Easy Button” Bash Script
 
 Create `setup-passthrough.sh`:
