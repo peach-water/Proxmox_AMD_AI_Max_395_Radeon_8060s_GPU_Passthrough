@@ -55,7 +55,7 @@ update-grub
 
 ### 2. Bind GPU to VFIO
 
-Create `/etc/modeprobe.d/vfio.conf`:
+Create `/etc/modprobe.d/vfio.conf`:
 
 ```bash
 options vfio-pci ids=1002:1586,1002:1640,1022:15e3 disable_vga=1
@@ -65,7 +65,7 @@ options vfio-pci ids=1002:1586,1002:1640,1022:15e3 disable_vga=1
 
 ### 3. Blacklist Host Drivers
 
-Edit `/etc/modeprobe.d/blacklist.conf`:
+Edit `/etc/modprobe.d/blacklist.conf`:
 
 ```bash
 blacklist amdgpu
